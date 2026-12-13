@@ -1,0 +1,1 @@
+wstunnel client -L udp://23456:localhost:23456?timeout_sec=0 wss://exam.com:1709
